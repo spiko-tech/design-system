@@ -35,6 +35,7 @@ import kbc from './kbc.png';
 import knab from './knab.svg';
 import laBanquePostale from './la-banque-postale.svg';
 import lcl from './lcl.svg';
+import legalplace from './legalplace.svg';
 import memoBank from './memo-bank.png';
 import monteDeiPaschi from './monte-dei-paschi.png';
 import n26 from './n26.png';
@@ -96,6 +97,7 @@ export const BANK_MARKS: Readonly<Record<string, string>> = {
   knab,
   'la-banque-postale': laBanquePostale,
   lcl,
+  legalplace,
   'memo-bank': memoBank,
   'neuflize-obc': abnAmro,
   'monte-dei-paschi': monteDeiPaschi,
