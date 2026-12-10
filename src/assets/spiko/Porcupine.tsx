@@ -105,4 +105,4 @@ export const ClassicPorcupine = ({
   );
 };
 
-export const Porcupine = ClassicPorcupine;
+export const Porcupine = ChristmasPorcupine;
