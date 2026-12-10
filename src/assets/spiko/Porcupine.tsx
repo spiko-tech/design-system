@@ -1,5 +1,6 @@
 import { cn } from '@/utils.js';
 import React from 'react';
+import { isChristmasSeason } from './isChristmasSeason.js';
 
 export const ChristmasPorcupine = ({
   ref,
@@ -105,4 +106,5 @@ export const ClassicPorcupine = ({
   );
 };
 
-export const Porcupine = ChristmasPorcupine;
+export const Porcupine = (props: React.ComponentProps<typeof ClassicPorcupine>) =>
+  isChristmasSeason() ? <ChristmasPorcupine {...props} /> : <ClassicPorcupine {...props} />;

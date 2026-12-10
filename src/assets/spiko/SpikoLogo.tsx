@@ -1,5 +1,6 @@
 import React from 'react';
 import { cn } from '../../utils.js';
+import { isChristmasSeason } from './isChristmasSeason.js';
 
 export const ChristmasLogo = ({
   ref,
@@ -129,4 +130,5 @@ export const ClassicLogo = ({
   );
 };
 
-export const Logo = ChristmasLogo;
+export const Logo = (props: React.ComponentProps<typeof ClassicLogo>) =>
+  isChristmasSeason() ? <ChristmasLogo {...props} /> : <ClassicLogo {...props} />;
