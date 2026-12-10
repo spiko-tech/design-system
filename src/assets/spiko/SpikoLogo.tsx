@@ -129,4 +129,4 @@ export const ClassicLogo = ({
   );
 };
 
-export const Logo = ClassicLogo;
+export const Logo = ChristmasLogo;
