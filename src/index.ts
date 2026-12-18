@@ -15,6 +15,7 @@ export * from './assets/logos/partners/AmundiLogo.js';
 export * from './assets/logos/partners/BnpLogo.js';
 export * from './assets/logos/partners/CaceisLogo.js';
 export * from './assets/logos/partners/CMEGroupLogo.js';
+export * from './assets/logos/partners/CreditAgricoleCaceisLogo.js';
 export * from './assets/logos/partners/CreditAgricoleLogo.js';
 export * from './assets/logos/partners/MarexLogo.js';
 export * from './assets/logos/partners/MsciLogo.js';
