@@ -10,7 +10,7 @@ import belfius from './belfius.png';
 import bforbank from './bforbank.png';
 import bil from './bil.png';
 import bnpParibas from './bnp-paribas.svg';
-import boursobank from './boursobank.png';
+import boursobank from './boursobank.svg';
 import bper from './bper.png';
 import bunq from './bunq.png';
 import caisseDepargne from './caisse-depargne.png';
