@@ -24,6 +24,7 @@ import creditMutuelArkea from './credit-mutuel-arkea.svg';
 import creditMutuel from './credit-mutuel.png';
 import deblock from './deblock.svg';
 import fineco from './fineco.png';
+import finom from './finom.png';
 import fortuneo from './fortuneo.png';
 import hiway from './hiway.png';
 import hsbc from './hsbc.png';
@@ -86,6 +87,7 @@ export const BANK_MARKS: Readonly<Record<string, string>> = {
   'credit-mutuel-arkea': creditMutuelArkea,
   deblock,
   fineco,
+  finom,
   fortuneo,
   hiway,
   hsbc,
