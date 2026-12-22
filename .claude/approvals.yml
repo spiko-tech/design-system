@@ -1,0 +1,11 @@
+# Docs: https://code.claude.com/docs/en/approvals
+version: 1
+rules:
+  # Protected files (this file, REVIEW.md...) also need a person, never a bot.
+  # The PR author counts as that person, so nobody else has to approve:
+  # https://code.claude.com/docs/en/approvals-policy#protected-files
+  - purpose: 'Claude approves a PR when its Code Review passes.'
+    paths: ['**']
+    verdict: { claude: comments, seats: [{ count: 1, from: [humans, '!pr/authors'] }] }
+    override:
+      - { if: 'claude/code_review = pass', verdict: { claude: approves, seats: 1 } }
