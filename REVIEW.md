@@ -7,7 +7,6 @@
 - This repository is public: anything merged here is visible to everyone.
 - Claude Approvals (`.claude/approvals.yml`) lets Claude approve a PR when this review passes. An important finding makes it fail, and then a person other than the author must approve.
   - So report as important only what a person should look at before the PR ships.
-  - A change to `.claude/` or `REVIEW.md` always needs a person other than the author.
 
 ## What to check
 

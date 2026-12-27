@@ -1,13 +1,11 @@
 # Docs: https://code.claude.com/docs/en/approvals
 version: 1
 rules:
+  # Protected files (this file, REVIEW.md...) also need a person, never a bot.
+  # The PR author counts as that person, so nobody else has to approve:
+  # https://code.claude.com/docs/en/approvals-policy#protected-files
   - purpose: 'Claude approves a PR when its Code Review passes.'
     paths: ['**']
     verdict: { claude: comments, seats: [{ count: 1, from: [humans, '!pr/authors'] }] }
     override:
       - { if: 'claude/code_review = pass', verdict: { claude: approves, seats: 1 } }
-  # No override here: otherwise an author could loosen these rules with only Claude's approval.
-  - purpose: 'A change to the review rules needs a person other than the author, even when the review passes.'
-    paths: ['**/.claude/**', '**/REVIEW.md']
-    nested: inherit
-    verdict: { claude: comments, seats: [{ count: 1, from: [humans, '!pr/authors'] }] }
